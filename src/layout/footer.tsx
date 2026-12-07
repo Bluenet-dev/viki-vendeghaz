@@ -141,14 +141,14 @@ export function Footer() {
 
         <div className="mt-6 pt-6 border-t border-white/5 text-center">
           <p className="text-xs text-[var(--nav-text)]/40">
-            Weboldal tervezés és fejlesztés:{" "}
+            Weboldal:{" "}
             <a
-              href="https://bluenet.hu"
+              href="https://bluenet.hu/vendeghaz-weboldal-keszites"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="font-medium text-[var(--nav-text)]/70 underline underline-offset-2 hover:text-white transition-colors"
             >
-              BlueNet
+              BlueNet – vendégház weboldal készítés
             </a>
           </p>
         </div>
